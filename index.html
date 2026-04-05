@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>אפליקציית אמבולנס</title>
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#d32f2f">
+
+<style>
+body { font-family: Arial; background:#f4f4f4; padding:20px; text-align:center; }
+h1 { margin-bottom:20px; }
+button {
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#d32f2f;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>האפליקציה שלך מוכנה להתקנה</h1>
+<button onclick="alert('אם מופיעה לך אופציה התקן/הוסף למסך הבית - לחץ עליה')">
+בדוק התקנה
+</button>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+
+</body>
+</html>
